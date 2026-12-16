@@ -9,23 +9,9 @@
 - **Risk assessment:** asset-based risk registers, treatment plans, and board-level risk briefings.
 
 ### Featured work
-| Project | What it shows |
-| --- | --- |
 | [**SG Control Crosswalk**](https://github.com/redflaglaboratory/SG-Control-Crosswalk) | 58 controls across 19 themes, mapping MAS TRM, PDPA and the CSA CCoP to ISO 27001:2022 Annex A and NIST CSF 2.0, with example audit evidence for banks and telcos. Includes a validation script. |
-| [Ransomware response case study](https://nikhilmg.com/#p-ackme) | Georgetown capstone: incident detection and response reports, vulnerability assessment, RMF change management and a CISO board briefing for an OT/ICS operator. |
-| [Enterprise risk management plan](https://nikhilmg.com/#p-hoyas) | Rebuilt a device maker's risk framework on NIST CSF 2.0 with ISO 27001 governance controls, a crown-jewel assessment and an executive roadmap. |
 
 ### Frameworks and tools
 **Frameworks:** ISO/IEC 27001/27002 · NIST CSF 2.0 · NIST RMF / SP 800-53 · PDPA · GDPR · SOC 2 · MAS TRM · CSA CCoP · COBIT · MITRE ATT&CK · OWASP Top 10
 
 **Tools:** Microsoft Purview (DLP) · Microsoft Sentinel · Tenable Nessus · Wireshark · Jira · Python · SQL · AWS
-
-### Credentials
-- 🎓 M.P.S. Cybersecurity Risk Management, Georgetown University (2026)
-- 🎓 B.S. Information Technology, NYIT (2023)
-- 📜 ISO/IEC 27001:2022 Information Security Associate (SkillFront)
-- 📜 Microsoft Copilot for Security
-
-### Currently
-- Growing the crosswalk (see its [roadmap](https://github.com/redflaglaboratory/SG-Control-Crosswalk/blob/main/docs/ROADMAP.md))
-- Looking for GRC, technology risk and data protection roles in Singapore
