@@ -1,9 +1,7 @@
-## Hi, I'm Nikhil 👋
+## Hi,
 
 **Cybersecurity GRC, based in Singapore.** I turn regulations into controls and audit evidence, so a team can collect evidence once and use it for every framework it answers to.
 
-[![Website](https://img.shields.io/badge/nikhilmg.com-portfolio-0A66C2?style=flat-square)](https://nikhilmg.com)
-[![Email](https://img.shields.io/badge/email-nikhilmg%40gmail.com-555?style=flat-square)](mailto:nikhilmg@gmail.com)
 ![Location](https://img.shields.io/badge/based%20in-Singapore-555?style=flat-square)
 ![Availability](https://img.shields.io/badge/available-immediately-2EA043?style=flat-square)
 
