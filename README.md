@@ -2,9 +2,6 @@
 
 **Cybersecurity GRC, based in Singapore.** I turn regulations into controls and audit evidence, so a team can collect evidence once and use it for every framework it answers to.
 
-![Location](https://img.shields.io/badge/based%20in-Singapore-555?style=flat-square)
-![Availability](https://img.shields.io/badge/available-immediately-2EA043?style=flat-square)
-
 ### What I work on
 - **Control mapping:** tracing one control (say, a quarterly access review) to every requirement it satisfies across ISO 27001, NIST CSF, MAS TRM and PDPA.
 - **Audit evidence:** defining what proves a control works, not just that a policy exists.
